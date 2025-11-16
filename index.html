@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FPS Aim Trainer – Cursor AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- UI overlay -->
+    <div id="ui">
+      <div id="score">Score: <span id="score-value">0</span></div>
+      <div id="timer">Time: <span id="timer-value">60</span>s</div>
+      <div id="crosshair">+</div>
+    </div>
+  </div>
+
+  <!-- Simple audio (base64 to avoid external files) -->
+  <audio id="shoot-sfx" src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBQAAAP//"></audio>
+  <audio id="hit-sfx" src="data:audio/wav;base64,UklGRiQCAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQACAADr/+v/6P/o/+j/6P/o/+j/6P/o/+j/6P/o/+j/"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
